@@ -15,6 +15,14 @@ export function summarise(monthly, annualRatePercent, years) {
   return { deposited, growth: total - deposited, total };
 }
 
+/** Cumulative figures at the end of each year, from year 1 to `years`. */
+export function yearlyBreakdown(monthly, annualRatePercent, years) {
+  return Array.from({ length: years }, (_, index) => {
+    const year = index + 1;
+    return { year, ...summarise(monthly, annualRatePercent, year) };
+  });
+}
+
 export function validate({ monthly, rate, years }) {
   const errors = {};
   if (!Number.isFinite(monthly) || monthly < 100 || monthly > 1000000) {
