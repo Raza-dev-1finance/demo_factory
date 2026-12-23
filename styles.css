@@ -1,0 +1,38 @@
+:root {
+  --ink: #1f2a37;
+  --muted: #55616f;
+  --paper: #f3f6f4;
+  --surface: #ffffff;
+  --line: #cfd8d3;
+  --brand: #14614a;
+  --brand-dark: #0d4635;
+  --danger: #a3261b;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --radius: 8px;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+.site-header { padding: var(--space-m) var(--space-l); background: var(--brand-dark); color: #fff; font-weight: 700; }
+.site-header span { margin-left: var(--space-s); font-weight: 400; }
+main { max-width: 60rem; margin: 0 auto; padding: var(--space-l) var(--space-m); }
+h1 { max-width: 20ch; margin: 0; font-size: clamp(1.75rem, 5vw, 2.75rem); line-height: 1.15; }
+h2 { margin: 0; font-size: 1rem; }
+.intro { max-width: 55ch; margin: var(--space-m) 0 var(--space-l); color: var(--muted); }
+.layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-m); align-items: start; }
+.card { padding: var(--space-l); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.field { margin-bottom: var(--space-m); }
+label { display: block; margin-bottom: var(--space-s); font-weight: 600; }
+input { width: 100%; padding: 0.65rem; border: 1px solid var(--muted); border-radius: var(--radius); color: inherit; font: inherit; }
+input[aria-invalid="true"] { border-color: var(--danger); }
+.error { margin: var(--space-s) 0 0; color: var(--danger); font-size: 0.9rem; }
+.error:empty { display: none; }
+button { width: 100%; padding: 0.75rem; border: 0; border-radius: var(--radius); background: var(--brand); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { background: var(--brand-dark); }
+:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.total { margin: var(--space-s) 0 var(--space-m); color: var(--brand); font-size: 2.25rem; font-weight: 700; overflow-wrap: anywhere; }
+dl { margin: 0; }
+dl div { display: flex; justify-content: space-between; gap: var(--space-m); padding: var(--space-s) 0; border-top: 1px solid var(--line); }
+dd { margin: 0; font-weight: 600; }
+.note { margin-bottom: 0; color: var(--muted); font-size: 0.9rem; }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gullak savings calculator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header class="site-header">Gullak <span>demo site</span></header>
+  <main>
+    <h1>See what a monthly habit adds up to</h1>
+    <p class="intro">Choose an amount to put aside each month and see an estimate of where it could end up.</p>
+    <div class="layout">
+      <form id="calculator" class="card" novalidate>
+        <div class="field">
+          <label for="monthly">Monthly deposit (₹)</label>
+          <input id="monthly" name="monthly" type="number" inputmode="numeric" min="100" max="1000000" value="5000" aria-describedby="monthly-error">
+          <p id="monthly-error" class="error" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="rate">Expected yearly rate (%)</label>
+          <input id="rate" name="rate" type="number" inputmode="decimal" min="0" max="30" step="0.1" value="8" aria-describedby="rate-error">
+          <p id="rate-error" class="error" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="years">Number of years</label>
+          <input id="years" name="years" type="number" inputmode="numeric" min="1" max="40" value="10" aria-describedby="years-error">
+          <p id="years-error" class="error" role="alert"></p>
+        </div>
+        <button type="submit">Calculate</button>
+      </form>
+      <section id="result" class="card result" aria-live="polite" hidden>
+        <h2>Estimated total</h2>
+        <p id="total" class="total"></p>
+        <dl>
+          <div><dt>You deposit</dt><dd id="deposited"></dd></div>
+          <div><dt>Estimated growth</dt><dd id="growth"></dd></div>
+        </dl>
+        <p class="note">An estimate at a steady rate. Actual returns vary and are not guaranteed.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

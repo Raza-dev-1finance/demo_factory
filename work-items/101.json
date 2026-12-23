@@ -1,0 +1,12 @@
+{
+  "id": 101,
+  "rev": 1,
+  "fields": {
+    "System.WorkItemType": "User Story",
+    "System.State": "Active",
+    "System.Title": "Show a year-by-year breakdown on the savings calculator",
+    "System.Description": "As a saver, I want to see how my money builds up each year, so that I can understand how growth adds up over time. Today the page shows only the final total.",
+    "Microsoft.VSTS.Common.AcceptanceCriteria": "1. Below the calculator, a table shows one row for each year, from year 1 to the chosen number of years.\n2. Each row shows the year, the total deposited so far, the estimated growth so far and the estimated balance.\n3. The last row matches the summary figures shown on the page.\n4. The table updates when the user presses Calculate, and is hidden when any input is invalid.\n5. Amounts use the same rupee format as the summary.\n6. The table is usable on a phone 375 pixels wide and by screen reader users.\n7. The existing calculation formula does not change."
+  },
+  "relations": []
+}
