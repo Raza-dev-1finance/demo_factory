@@ -36,3 +36,10 @@ dl { margin: 0; }
 dl div { display: flex; justify-content: space-between; gap: var(--space-m); padding: var(--space-s) 0; border-top: 1px solid var(--line); }
 dd { margin: 0; font-weight: 600; }
 .note { margin-bottom: 0; color: var(--muted); font-size: 0.9rem; }
+.breakdown { margin-top: var(--space-m); }
+.table-scroll { margin-top: var(--space-m); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: var(--space-s); border-top: 1px solid var(--line); text-align: right; }
+th:first-child { text-align: left; }
+thead th { border-top: 0; color: var(--muted); font-size: 0.9rem; vertical-align: bottom; }
+td { white-space: nowrap; }
